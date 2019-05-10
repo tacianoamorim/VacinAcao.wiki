@@ -1,4 +1,3 @@
-# Requisitos do Sistema
 
 ## Reuisitos Funcionais
 
@@ -8,7 +7,7 @@ Deve ser possível realizar o login na aplicação pelos usuários ou demais per
 
 ## Reuisitos Não-Funcionais
 ### [RNF01] Performance
-**_Prioridade: [ ]Essencial [X]Importante [ ] Desejável_**
+_**Prioridade:** [ ]Essencial [X]Importante [ ] Desejável_
 A resposta que o sistema dá, não pode passar de três segundos com o banco.
 
 ### [RNF02] Segurança
