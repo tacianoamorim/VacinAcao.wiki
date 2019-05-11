@@ -8,8 +8,14 @@
 ### Fases do projeto
 
 Descrição|Artefatos
----|---
-Analise| [Requisitos](Requisitos)  [Casos de Uso](CasosDeUso)
+
+### Analise
+* [Requisitos](Requisitos)  
+* [[UC001] - Cadastro de cliente](CasosDeUso)
+
+
+
+
 Projeto | [Requisitos](Requisitos)  [Casos de Uso](CasosDeUso)
 
 
