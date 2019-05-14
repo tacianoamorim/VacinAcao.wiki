@@ -1,23 +1,19 @@
 ## Pré-condições: 
 
-<Liste aqui todas as pré-condições do caso de uso. Pré-condição de um caso de uso é o estado em que o sistema deve estar para realizar o caso de uso. >
+- O usuário deve estar logado na aplicação como administrador do sistema.
 
 
 ## Pós-condições: 
-
-<Liste aqui todas as pós-condições do caso de uso. Pós-condição de um caso de uso é a lista de possíveis estados em que o sistema pode estar imediatamente após o término da realização do caso de uso. >
-Requisitos atendidos: <Liste aqui todos os requisitos de cliente (RFs, RNFs e RESTs) do qual esse  caso de uso é derivado, referenciando apenas os códigos dos mesmos. Esse campo é obrigatório se a MRT não estiver sendo usada e pelo menos um RF precisa ser referenciado. > 
-<Opcional> Casos de Uso relacionados: <Liste aqui todos os casos de uso que possuem dependência com este, referenciando apenas os códigos dos mesmos. > 
+- Uma nova campanha será cadastrada no sistema.
 
 [[RF001]](https://github.com/tacianoamorim/cadegotinha/wiki/Requisitos#rf001-login)
+[[RF002]](https://github.com/tacianoamorim/cadegotinha/wiki/Requisitos#rf002-cadastro-das-campanhas-de-vacinação)
+
 
 ## Fluxo de eventos principal
 
-<Descreva aqui o fluxo de eventos principal que ocorre durante a execução do caso de uso.Caso um passo do fluxo de eventos principal possa levar à execução de um fluxo alternativo ou de exceção, coloque o identificador do fluxo alterantivo/exceção ao lado deste passo. Lembre de deixar explícito como o caso de uso inicia.
+1. O usuário deve preencher as informações ( Nome da campanha*, Público alvo*, Valor disponibilizado para propaganda (TV, Rádio, Web), Valor disponibilizado para os custos logísticos, Quantidade de vacinas disponibilizadas*, Período da campanha* e perído da vacinação* ) e Salvar. **[FE01]**
 
-1. passo 1
-1. passo 2
-...
 
 ## Fluxos Alternativos
 
@@ -28,6 +24,8 @@ Requisitos atendidos: <Liste aqui todos os requisitos de cliente (RFs, RNFs e RE
 
 ##  Fluxos de Exceção
 
-[**FE01] Fluxo de Exceção WW**
+**[FE01] Campos obrigatórios não preenchidos**
 
-<Use este espaço para descrever o fluxo de exceção WW do caso de uso.>
+1. Caso algum dos campos obrigatórios não esteja preenchido o sistema deve exibir a mensagem _"Preencha todos os campos obrigatórios"_;
+2. O sistema deve destacar todos os campos obrigatórios não preenchidos;
+3. O sistema volta para o passo 1 do fluxo principal.
