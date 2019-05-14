@@ -11,8 +11,7 @@ Descrição|Artefatos
 
 ### Analise
 * [Documento de Requisitos](Requisitos)  
-* [[UC001] - Cadastro de cliente](CasosDeUso)
-
+* [Documento de Casos de Uso](CasoUso)  
 
 
 
