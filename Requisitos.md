@@ -6,6 +6,11 @@ _**Prioridade:** [X]Essencial [ ]Importante [ ] Desejável_
 
 Deve ser possível realizar o login na aplicação pelos usuários ou demais perfis.
 
+### [RF002] Cadastro das Campanhas de Vacinação
+_**Prioridade:** [X]Essencial [ ]Importante [ ] Desejável_
+
+Deve ser possível realizar o cadastro das campanhas de vacinação. Sendo registrados também as informações relativas aos valores utilizados para divulgação e logistica. Assim como, o registro da quantidade de vaginas necessárias. 
+
 
 
 ***
