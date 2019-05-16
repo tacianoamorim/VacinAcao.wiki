@@ -7,7 +7,7 @@
 
 ### Fases do projeto
 
-Descrição|Artefatos
+Descrição | Artefatos
 
 ### Analise
 * [Documento de Requisitos](Requisitos)  
@@ -15,7 +15,7 @@ Descrição|Artefatos
 
 
 
-Projeto | [Requisitos](Requisitos)  [Casos de Uso](CasosDeUso)
+Projeto | [Requisitos](Requisitos) | [Casos de Uso](CasosDeUso)
 
 
 
