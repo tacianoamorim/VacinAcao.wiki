@@ -3,7 +3,7 @@
 ### Alunos
 * Danilo
 * Taciano Amorim
-* Tamires 
+* Tamires Carvalho
 
 ### Fases do projeto
 
