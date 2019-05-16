@@ -1,6 +1,6 @@
 ## Pré-condições: 
 
-<Liste aqui todas as pré-condições do caso de uso. Pré-condição de um caso de uso é o estado em que o sistema deve estar para realizar o caso de uso. >
+O sistema deve ter vacinas previamente cadastradas no sistema.
 
 
 ## Pós-condições: 
