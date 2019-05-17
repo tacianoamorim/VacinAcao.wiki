@@ -10,7 +10,13 @@ Requisitos atendidos: <Liste aqui todos os requisitos de cliente (RFs, RNFs e RE
 <Opcional> Casos de Uso relacionados: <Liste aqui todos os casos de uso que possuem dependência com este, referenciando apenas os códigos dos mesmos. > 
 
 [[RF001]](https://github.com/tacianoamorim/cadegotinha/wiki/Requisitos#rf001-login)
-
+[[RF002]](https://github.com/tacianoamorim/cadegotinha/wiki/Requisitos#rf002-login)
+[[RF003]](https://github.com/tacianoamorim/cadegotinha/wiki/Requisitos#rf003-login)
+[[RF004]](https://github.com/tacianoamorim/cadegotinha/wiki/Requisitos#rf004-login)
+[[RF005]](https://github.com/tacianoamorim/cadegotinha/wiki/Requisitos#rf005-login)
+[[RF006]](https://github.com/tacianoamorim/cadegotinha/wiki/Requisitos#rf006-login)
+[[RF007]](https://github.com/tacianoamorim/cadegotinha/wiki/Requisitos#rf007-login)
+[[RF008]](https://github.com/tacianoamorim/cadegotinha/wiki/Requisitos#rf008-login)
 ## Fluxo de eventos principal
 
 1. O usuário informa o seu login e senha e faz o login
