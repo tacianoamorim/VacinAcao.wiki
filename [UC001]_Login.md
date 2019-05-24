@@ -5,10 +5,6 @@
 ## Pós-condições: 
 - O usuário terá acesso as funcionalidades do sistema referentes ao seu tipo de usuário (administrador ou usuário comum)
 
-<Liste aqui todas as pós-condições do caso de uso. Pós-condição de um caso de uso é a lista de possíveis estados em que o sistema pode estar imediatamente após o término da realização do caso de uso. >
-Requisitos atendidos: <Liste aqui todos os requisitos de cliente (RFs, RNFs e RESTs) do qual esse  caso de uso é derivado, referenciando apenas os códigos dos mesmos. Esse campo é obrigatório se a MRT não estiver sendo usada e pelo menos um RF precisa ser referenciado. > 
-<Opcional> Casos de Uso relacionados: <Liste aqui todos os casos de uso que possuem dependência com este, referenciando apenas os códigos dos mesmos. > 
-
 [[RF001]](https://github.com/tacianoamorim/cadegotinha/wiki/Requisitos#rf001-login)
 [[RF002]](https://github.com/tacianoamorim/VacinAcao/wiki/Requisitos#rf002-cadastro-das-campanhas-de-vacina%C3%A7%C3%A3o)
 [[RF003]](https://github.com/tacianoamorim/VacinAcao/wiki/Requisitos#rf003-relat%C3%B3rio-sobre-estoque)
@@ -22,7 +18,8 @@ Requisitos atendidos: <Liste aqui todos os requisitos de cliente (RFs, RNFs e RE
 [[UC001]](https://github.com/tacianoamorim/VacinAcao/wiki/%5BUC001%5D_Cadastro_Campanha)
 ## Fluxo de eventos principal
 
-1. O usuário informa o seu login e senha e faz o login
+1. O usuário informa o seu login e senha e faz o login. [FA01][FE01]
+2. O sistema informa que o login foi realizado com sucesso.
 
 ## Fluxos Alternativos
 
