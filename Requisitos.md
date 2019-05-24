@@ -67,7 +67,7 @@ _**Prioridade:** []Essencial [X]Importante [ ] Desejável_
 Deve ser possível registrar sugestões ou reclamações a respeitos do app ou a iteração com as unidades de atendimento. 
 **[MU]**
 
-### [RF010] Rigistrar alertas
+### [RF010] Registrar alertas
 _**Prioridade:** [ ]Essencial [X]Importante [ ] Desejável_
 
 Deve ser possível registrar lembretes para campanhas ou períodos de vacinação inerente a faixa etária.
@@ -76,7 +76,7 @@ Deve ser possível registrar lembretes para campanhas ou períodos de vacinaçã
 ### [RF011] Consultar calendário de vacinação
 _**Prioridade:** [X]Essencial [ ]Importante [ ] Desejável_
 
-Deve ser possível consultar a caderneta de vacinação, onde serão exibidos todas as vacinas tomadas com suas informações complemetares e as que ainda devem ser tomadas.
+Deve ser possível consultar a caderneta de vacinação, onde serão exibidos todas as vacinas tomadas com suas informações complementares e as que ainda devem ser tomadas.
 **[MU]**
 
 ### [RF012] Consultar de disponibilidade de vacinas
