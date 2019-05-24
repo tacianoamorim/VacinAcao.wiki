@@ -1,7 +1,7 @@
 # Projeto VacinAção
 
 ## Alunos
-* Danilo
+* Danilo Araújo
 * Taciano Amorim
 * Tamires Carvalho
 
