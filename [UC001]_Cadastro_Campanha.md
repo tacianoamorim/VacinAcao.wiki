@@ -6,6 +6,8 @@
 ## Pós-condições: 
 - Uma nova campanha será cadastrada no sistema.
 
+## Requisitos atendidos: 
+
 [[RF001]](https://github.com/tacianoamorim/cadegotinha/wiki/Requisitos#rf001-login)
 [[RF002]](https://github.com/tacianoamorim/cadegotinha/wiki/Requisitos#rf002-cadastro-das-campanhas-de-vacinação)
 
