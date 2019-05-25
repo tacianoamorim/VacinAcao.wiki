@@ -13,7 +13,7 @@
 
 [[UC006] Registrar realocação de vacinas]([UC006]_Registrar_realocação_de_vacinas)
 
-[[UC007] Registrar surto]([UC007]_Registrar_surtos)
+[[UC007] Registrar surtos]([UC007]_Registrar_surtos)
 
 [[UC008] Registrar fases do desenvolvimento infantil]([UC008]_Registrar_fases_do_desenvolvimento_infantil)
 
