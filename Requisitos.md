@@ -98,7 +98,7 @@ _**Prioridade:** [X]Essencial [ ]Importante [ ] Desejável_
 Deve ser possível gerar relatórios referentes ao estoque de vacinas registradas no sistema. 
 **[MMS],[MSS],[MUS],[MU]**
 
-### [RF015] Exportar\compartilhar carteira de vacinação
+### [RF015] Exportar/compartilhar carteira de vacinação
 _**Prioridade:** [X]Essencial [ ]Importante [ ] Desejável_
 
 O sistema deve permitir que o usuário exporte e\ou compartilhe sua carteira de vacinação.
