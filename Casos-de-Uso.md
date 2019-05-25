@@ -5,9 +5,9 @@
 
 [[UC002] Cadastro de Campanha]([UC002]_Cadastro_Campanha)
 
-[[UC003] Cadastro de lote de vacinas]([UC003]_Cadastro_de_lote_de_vacinas)
+[[UC003] Cadastro de lote de vacinas]([UC003]_Cadastro_de lotes_de_vacinas)
 
-[[UC004] Registrar aplicação de vacinas]([[UC004]_Registrar_aplicação_de_vacinas)
+[[UC004] Registrar aplicação de vacinas]([UC004]_Registrar_aplicação_de_vacinas)
 
 [[UC005] Registrar distribuição de vacinas]([UC005]_Registrar_distribuição_de_vacinas)
 
