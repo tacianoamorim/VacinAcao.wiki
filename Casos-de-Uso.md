@@ -3,7 +3,7 @@
 ***
 [[UC001] Login]([UC001]_Login)
 
-[[UC002] Cadastro de Campanha]([UC001]_Cadastro_Campanha)
+[[UC002] Cadastro de Campanha]([UC002]_Cadastro_Campanha)
 
 [[UC003] Cadastro de lote de vacinas]([UC003]_Cadastro_de_lote_de_vacinas)
 
@@ -13,7 +13,7 @@
 
 [[UC006] Registrar realocação de vacinas]([UC006]_Registrar_realocação_de_vacinas)
 
-[[UC007] Registrar surto]([UC006]_Registrar_realocação_de_vacinas)
+[[UC007] Registrar surto]([UC007]_Registrar_surtos)
 
 [[UC008] Registrar fases do desenvolvimento infantil]([UC008]_Registrar_fases_do_desenvolvimento_infantil)
 
