@@ -79,7 +79,7 @@ _**Prioridade:** [X]Essencial [ ]Importante [ ] Desejável_
 Deve ser possível consultar a caderneta de vacinação, onde serão exibidos todas as vacinas tomadas com suas informações complementares e as que ainda devem ser tomadas.
 **[MU]**
 
-### [RF012] Consultar de disponibilidade de vacinas
+### [RF012] Consultar disponibilidade de vacinas
 _**Prioridade:** [ ]Essencial [X]Importante [ ] Desejável_
 
 Deve ser possível consultar em quais unidades de saúde existem vacinas disponíveis para o usuário. 
