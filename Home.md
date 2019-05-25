@@ -9,7 +9,7 @@
 
 ### Analise
 * [Documento de Requisitos](Requisitos)  
-* [Documento de Casos de Uso](CasoUso)  
+* [Documento de Casos de Uso](https://github.com/tacianoamorim/VacinAcao/wiki/Casos-de-Uso)  
 
 ### Projeto
 * [Plano de Gerência de Configuração e Mudanção](PlanoGerenciaConfiguracao)  
