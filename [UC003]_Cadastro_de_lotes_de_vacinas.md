@@ -1,33 +1,29 @@
 ## Pré-condições: 
 
-
+* Deve existir lote de vacinas recebido para cadastrar.
+* O usuário deve estar logado como administrador no sistema.
 
 
 ## Pós-condições: 
 
-<Liste aqui todas as pós-condições do caso de uso. Pós-condição de um caso de uso é a lista de possíveis estados em que o sistema pode estar imediatamente após o término da realização do caso de uso. >
-Requisitos atendidos: <Liste aqui todos os requisitos de cliente (RFs, RNFs e RESTs) do qual esse  caso de uso é derivado, referenciando apenas os códigos dos mesmos. Esse campo é obrigatório se a MRT não estiver sendo usada e pelo menos um RF precisa ser referenciado. > 
-<Opcional> Casos de Uso relacionados: <Liste aqui todos os casos de uso que possuem dependência com este, referenciando apenas os códigos dos mesmos. > 
+* O lote de vacinas é cadastrado no sistema e registrado no banco de dados.
 
+## Requisitos atendidos: 
+[[RF001]](https://github.com/tacianoamorim/cadegotinha/wiki/Requisitos#rf001-login)
 [[RF003]](https://github.com/tacianoamorim/VacinAcao/wiki/Requisitos#rf003-cadastro-de-lotes-de-vacinas)
 
 ## Fluxo de eventos principal
 
-<Descreva aqui o fluxo de eventos principal que ocorre durante a execução do caso de uso.Caso um passo do fluxo de eventos principal possa levar à execução de um fluxo alternativo ou de exceção, coloque o identificador do fluxo alterantivo/exceção ao lado deste passo. Lembre de deixar explícito como o caso de uso inicia.
-
-1. passo 1
-1. passo 2
-...
+1. O usuário preenche os dados referentes ao lote de vacinas. (Data de fabricação*, Data de validade*, Número do lote*, Tipo de vacina*, complemento).
+2. O usuário clica em "Registrar". [FA01] [FA02]
+3. O sistema salva as informações e atualiza o banco de dados.
 
 ## Fluxos Alternativos
 
-**[FA01] Fluxo Alternativo XX**
+**[FA01] Campo não preenchido**
 
-<Use este espaço para descrever o fluxo alterantivo XXX do caso de uso.>
-...
+1. O sistema envia ao usuário uma mensagem informando qual(is) campo(s) obrigatório(s) não foi/foram preenchido(s) e retorna ao passo 1.
 
-##  Fluxos de Exceção
+**[FA02] Campo com caracteres inválidos**
 
-[**FE01] Fluxo de Exceção WW**
-
-<Use este espaço para descrever o fluxo de exceção WW do caso de uso.>
+1. O sistema envia ao usuário uma mensagem informando qual(is) campo(s) obrigatório(s) foi/foram preenchido(s) de forma incorreta e retorna ao passo 1.
