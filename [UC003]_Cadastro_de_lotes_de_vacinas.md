@@ -14,9 +14,10 @@
 
 ## Fluxo de eventos principal
 
-1. O usuário preenche os dados referentes ao lote de vacinas. (Data de fabricação*, Data de validade*, Número do lote*, Tipo de vacina*, complemento).
-2. O usuário clica em "Registrar". [FA01] [FA02]
-3. O sistema salva as informações e atualiza o banco de dados.
+1. O usuário navega até a aba de cadastro de lote de vacinas.
+2. O usuário preenche os dados referentes ao lote de vacinas. (Data de fabricação*, Data de validade*, Número do lote*, Tipo de vacina*, complemento).
+3. O usuário clica em "Registrar". [FA01] [FA02]
+4. O sistema salva as informações e atualiza o banco de dados.
 
 ## Fluxos Alternativos
 
