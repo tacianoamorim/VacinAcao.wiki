@@ -14,7 +14,8 @@
 
 ## Fluxo de eventos principal
 
-1. O usuário deve preencher as informações ( Nome da campanha*, Público alvo*, Valor disponibilizado para propaganda (TV, Rádio, Web), Valor disponibilizado para os custos logísticos, Quantidade de vacinas disponibilizadas*, Período da campanha* e perído da vacinação* ) e Salvar. **[FE01]**
+1. O usuário deve preencher as informações ( Nome da campanha*, Público alvo*, Valor disponibilizado para propaganda (TV, Rádio, Web), Valor disponibilizado para os custos logísticos, Quantidade de vacinas disponibilizadas*, Período da campanha* e perído da vacinação* ). **[FE01]**
+2. O usuário clica no botão Salvar ou tecla ENTER
 
 
 ## Fluxos Alternativos
