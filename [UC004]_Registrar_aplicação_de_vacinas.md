@@ -31,6 +31,6 @@
 
 ##  Fluxos de Exceção
 
-[**FE01] Vacina já aplicada **
+**[FE01] Vacina já aplicada**
 
 1. O sistema envia ao usuário uma mensagem informando que a vacina já foi aplicada e retorna ao passo 1.
