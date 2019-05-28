@@ -1,7 +1,7 @@
 1. **Processo de gerencia de configuração**
 2. **Ferramentas**
 3. **Gerenciamento de configuração**
-    3.1 Armazenamento dos itens de configuração
+    3. 3.  Armazenamento dos itens de configuração
     3.2 Artefatos dos itens de configuração
     3.3 Baselines do projeto
 4. **Controle de configuração**
