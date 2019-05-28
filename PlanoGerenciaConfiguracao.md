@@ -7,5 +7,5 @@
 * Baselines do projeto
 4. **Controle de configuração**
 * 1. Criação de branch
-* 1. 1. Nomenclaturas
+*   1. Nomenclaturas
 * Solicitações de mudança
