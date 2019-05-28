@@ -10,7 +10,7 @@
 
     [3.3 Baselines do projeto]
 
-[4. **Controle de configuração**]
+[4. **Controle de configuração**] (https://github.com/tacianoamorim/VacinAcao/wiki/Controle-de-configura%C3%A7%C3%A3o)
 
     [4.1 Criação de branch]
 
