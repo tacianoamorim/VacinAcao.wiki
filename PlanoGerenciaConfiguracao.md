@@ -1,8 +1,8 @@
 [1. **Processo de gerencia de configuração**](Processo_gerencia)
 
-[2. **Ferramentas**](Ferramentas)
+[2. **Ferramentas**]
 
-[3. **Gerenciamento de configuração**](Gerenciamento_de_configuração)
+[3. **Gerenciamento de configuração**]
 
     [3.1  Armazenamento dos itens de configuração]
 
@@ -10,7 +10,7 @@
 
     [3.3 Baselines do projeto]
 
-[4. **Controle de configuração**] (https://github.com/tacianoamorim/VacinAcao/wiki/Controle-de-configura%C3%A7%C3%A3o)
+[4. **Controle de configuração**] (Controle_de_configuração)
 
     [4.1 Criação de branch]
 
