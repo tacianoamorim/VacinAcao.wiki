@@ -1,0 +1,1 @@
+Padrões para o Git
