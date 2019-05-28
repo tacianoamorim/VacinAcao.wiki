@@ -10,7 +10,7 @@
 
     [3.3 Baselines do projeto]
 
-[4. **Controle de configuração**] (Controle_de_configuração)
+[4. **Controle de configuração**](Controle_de_configuração)
 
     [4.1 Criação de branch]
 
