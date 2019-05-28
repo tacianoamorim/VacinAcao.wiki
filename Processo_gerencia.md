@@ -1,1 +1,1 @@
-Organização, responsabilidades e relação com outras fases de desenvolvimento
+###  A gerência de configuração é feita por meio do Github, utilizando todas as ferramentas disponíveis nele. Cada desenvolvedor irá trabalhar em uma _branch_ específica para a _task_, partindo inicialmente da _branch_ de desenvolvimento (DEV), onde após finalizada e testada, a solicitação de _pull request_ será feita para a _branch_ de desenvolvimento. Após o final do ciclo de tarefas, será feito um _merge_ com a _branch_ master que já contém todos os incrementos funcionais e devidamente testados.
