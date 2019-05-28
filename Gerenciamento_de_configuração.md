@@ -1,0 +1,1 @@
+Qual estrutura do repositório.
