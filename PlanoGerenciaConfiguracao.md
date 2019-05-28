@@ -12,7 +12,7 @@
 
 [4. **Controle de configuração**](Controle_de_configuração)
 
-    md`[4.1 Criação de branch](Criação_de_branch)`
+    [4.1 Criação de branch](Criação_de_branch)
 
     [4.2 Nomenclaturas](Nomenclaturas)
 
