@@ -1,6 +1,6 @@
 [1. **Processo de gerencia de configuração**](Processo_gerencia)
 
-[2. **Ferramentas**]
+[2. **Ferramentas**](Ferramentas)
 
 [3. **Gerenciamento de configuração**]
 
