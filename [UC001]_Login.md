@@ -21,6 +21,7 @@
 
 1. O usuário informa o seu login e senha e faz o login. [FA01][FE01]
 2. O sistema informa que o login foi realizado com sucesso.
+2.1 *Exibe*
 
 ## Fluxos Alternativos
 
