@@ -14,6 +14,6 @@
 
     [4.1 Criação de branch](Criação_de_branch)
 
-    [4.2 Nomenclaturas](https://github.com/tacianoamorim/VacinAcao/wiki/Nomenclaturas)
+    [4.2 Nomenclaturas](Nomenclaturas_Projeto)
 
     [4.3 Solicitações de mudança]
