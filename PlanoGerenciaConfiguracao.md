@@ -14,6 +14,5 @@
     
 [4.1 Criação de branch](Criação_de_branch)
 
-[4.2 Nomenclaturas](Nomenclaturas)
-
+[4.2 Nomenclaturas](Nomenclaturas)  
 [4.3 Solicitações de mudança](Solicitações_de_mudança)
