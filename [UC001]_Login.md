@@ -5,6 +5,7 @@
 ## Pós-condições: 
 - O usuário terá acesso as funcionalidades do sistema referentes ao seu tipo de usuário (administrador ou usuário comum)
 
+## Requisitos atendidos: 
 [[RF001]](https://github.com/tacianoamorim/cadegotinha/wiki/Requisitos#rf001-login)
 [[RF002]](https://github.com/tacianoamorim/VacinAcao/wiki/Requisitos#rf002-cadastro-das-campanhas-de-vacina%C3%A7%C3%A3o)
 [[RF003]](https://github.com/tacianoamorim/VacinAcao/wiki/Requisitos#rf003-relat%C3%B3rio-sobre-estoque)
