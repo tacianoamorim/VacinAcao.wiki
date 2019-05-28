@@ -6,6 +6,6 @@
 * Artefatos dos itens de configuração
 * Baselines do projeto
 4. **Controle de configuração**
-* Criação de branch
-* Nomenclaturas
+* 1. Criação de branch
+* 1. 1. Nomenclaturas
 * Solicitações de mudança
