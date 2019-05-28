@@ -1,0 +1,1 @@
+Ferramentas necessárias para o desenvolvimento das atividades.
