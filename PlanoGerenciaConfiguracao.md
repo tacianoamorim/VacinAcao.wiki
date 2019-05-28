@@ -2,12 +2,9 @@
 
 [2. **Ferramentas**](Ferramentas)
 
-[3. **Gerenciamento de configuração**](Gerenciamento_de_configuração)
-
-[3.1  Armazenamento dos itens de configuração]()
-
-[3.2 Artefatos dos itens de configuração]()
-
+[3. **Gerenciamento de configuração**](Gerenciamento_de_configuração)  
+[3.1  Armazenamento dos itens de configuração]()  
+[3.2 Artefatos dos itens de configuração]()  
 [3.3 Baselines do projeto]()
 
 [4. **Controle de configuração**](Controle_de_configuração)  
