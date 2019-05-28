@@ -2,7 +2,7 @@
 
 [2. **Ferramentas**](Ferramentas)
 
-[3. **Gerenciamento de configuração**]
+[3. **Gerenciamento de configuração**](Gerenciamento_de_configuração)
 
     [3.1  Armazenamento dos itens de configuração]
 
