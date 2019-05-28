@@ -1,8 +1,8 @@
 [1. **Processo de gerencia de configuração**](Processo_gerencia)
 
-[2. **Ferramentas**]
+[2. **Ferramentas**](Ferramentas)
 
-[3. **Gerenciamento de configuração**]
+[3. **Gerenciamento de configuração**](Gerenciamento_de_configuração)
 
     [3.1  Armazenamento dos itens de configuração]
 
