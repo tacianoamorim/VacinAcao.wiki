@@ -45,6 +45,27 @@ Utilizaremos a seguinte estrutura de branches:
 | hotfix      | Branch para correção de bug's        |
 | release      | Branch criada para geração/teste de versões       |
 
+## 5 PADRÕES
+Esta sessão descreve os padrões de identificação dos artefatos adotados para o desenvolvimento do projeto. 
+
+### 5.1 Identificadores
+Com exceção das atas de reunião e dos arquivos de código do sistema, a nomenclatura de todos os itens de configuração deve possuir o seguinte formato: T2D-<NOME_DO_ARTEFATO>, no qual “T2D” é a sigla referente ao nome da fábrica. Se o nome do artefato possuir mais de uma palavra, elas devem ser separadas por um undeline (_). Entre a sigla e nome do artefato, utiliza-se apenas um hífen, sem espaços. 
+Já nas atas de reunião, a nomenclatura deve ter a seguinte estrutura: 
+T2D-Ata-<DATA>, sendo que, assim como “T2D”, a palavra “Ata” deve ser usada obrigatoriamente. Como identificador de cada ata, utiliza-se a data de realização da reunião referente no formato AAAA-MM-DD. 
+
+### 5.2 Controle de Versão
+- As versões dos artefatos sob a gerência de configuração devem ser representadas no padrão “X.Y”, no qual o “X” é um número decimal, que representa uma versão final do artefato, ou seja, cada incremento neste número indica uma aprovação do artefato. Já o “Y” é um número decimal, que representa uma alteração na versão final do artefato, ou seja, cada incremento do mesmo indica uma alteração no artefato.
+- As versões dos artefatos relativos as versões do sistema devem ser representadas no padrão “X.Y.Z”, no qual o “X” é um número decimal, que representa uma versão arqutetural, ou seja, cada incremento neste número indica houve uma mudança relevante na arquitetura do projeto. Já o “Y” é um número decimal, que representa uma ou mais novas funcionalidades liberadas e o "Z" é um número decimal, que representa uma ou mais correções de erro liberadas.
+
+
+
+
+
+
+
+
+
+#######################################################
 ## 5. Controle de configuração
 
 ### 4.1 Criação de branch
