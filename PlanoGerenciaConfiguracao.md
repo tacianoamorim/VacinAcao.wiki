@@ -1,4 +1,4 @@
-## 1. INTRODUÇÃO 
+## 1. Introdução 
 O objetivo deste documento é registrar as decisões pertinentes à gerência de configuração. Deve-se então identificar, manter a integridade e gerenciar os itens de configuração do sistema VacinAção. 
 
 ## 2. Processo de gerencia de configuração
