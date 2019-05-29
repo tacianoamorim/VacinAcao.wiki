@@ -83,7 +83,7 @@ Durante o ciclo de vida da solicitação, a CR recebe os seguintes Rótulos:
 
 |   Estado inicial  |   Próximo estado   | Descrição |
 | ------------- | ------------- | ---------------- |
-|  - - - -   |   new / bug   | Aplicar a novas issues 
+|  - - - -   |   new / bug   | Aplicar a novas issues (apenas na criação e não deve ser removida)|
 |  - - - -   |  in progress  | Informa que está em execução |
 |  in progress   |  done | Informa que já foi implelemntado |
 |  done   | tested  | Informa que está sendo testado |
