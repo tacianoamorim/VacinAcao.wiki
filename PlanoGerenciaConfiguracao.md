@@ -30,10 +30,11 @@ Os artefatos que estão sobre controle da gerência de configuração, bem como 
 
 | Artefato    | Localização        |   Responsável   |
 | ------------- | ------------- | ------------ |
+| [Plano de Gerenciamento de Requisitos](https://github.com/tacianoamorim/VacinAcao/wiki/PlanoGerenciaConfiguracao)      | GitHub/Wiki          | Equipe |
 | [Código](https://github.com/tacianoamorim/VacinAcao)      | GitHub/VacinAcao/2-CodigoFonte          | Equipe |
 | [Documento de Requisitos](https://github.com/tacianoamorim/VacinAcao/wiki/Requisitos)       | GitHub/Wiki          | Equipe |
 | [Documento de Casos de Uso](https://github.com/tacianoamorim/VacinAcao/wiki/Casos-de-Uso)      | GitHub/Wiki          | Equipe |
-| [Plano de Gerenciamento de Requisitos](https://github.com/tacianoamorim/VacinAcao/wiki/PlanoGerenciaConfiguracao)      | GitHub/Wiki          | Equipe |
+
 
 ### 4.3 Política de para criação de branches
 Utilizaremos a seguinte estrutura de branches:
@@ -59,88 +60,33 @@ T2D-Ata-<DATA>, sendo que, assim como “T2D”, a palavra “Ata” deve ser us
 - As versões dos artefatos relativos as versões do sistema devem ser representadas no padrão “X.Y.Z”, no qual o “X” é um número decimal, que representa uma versão arqutetural, ou seja, cada incremento neste número indica houve uma mudança relevante na arquitetura do projeto. Já o “Y” é um número decimal, que representa uma ou mais novas funcionalidades liberadas e o "Z" é um número decimal, que representa uma ou mais correções de erro liberadas.
 
 
+## 6 CONTROLE DA CONFIGURAÇÃO
+
+### 6.1 Solicitação de mudança (CR)
+Todas as alterações realizadas na baseline devem ser registradas através da ferramenta de issues do GitHub, e, apenas, por membros da fábrica. Cada CR (issue) contém os seguintes campos1: 
+- Título 
+`descreva o número do caso de uso afetado e um resumo do erro, ex. _[UC001] XXXXXXXXX_. Caso afete mais de um ou nenhum descreva _[UC000] XXXXXXX_.`
+- Texto
+`RESUMO:`
+`Breve descrição do problema.`
+`DESCRIÇÃO:`
+`Descrição detalhada do problema, respondendo as perguntas: `
+`“Passos para reprodução”, “Qual saída esperada e qual é a saída real?”`
+`E qualquer outra informação que o solicitante achar importante.`
+- Deve ser atribuido a issue a algum mebro da equipe
+- Deve ser aplicado o rótulo new ou bug a issue
 
 
+### 6.2 Ciclo de vida da CR
+Durante o ciclo de vida da solicitação, a CR recebe os seguintes Rótulos:
 
-
-
-
-
-#######################################################
-
-## 6 CONTROLE DA CONFIGURAÇÃO  Procedimento de mudança
-
-### 6.1 Procedimento de mudança
-Vide Processo de Desenvolvimento da IESolutions.
-
-6.2 Solicitação de mudança (CR)
-As solicitações de mudança em requisitos do projeto devem seguir os procedimentos apresentados no Plano de Gerenciamento de Requisitos (IES-PLANO_GERENCIAMENTO_REQUISITOS).
-O controle das mudanças realizadas nos artefatos deve ser realizado através da sessão “Histórico de Revisões”, apresentada em cada artefato. Esse histórico deve conter o nome do autor da mudança, a descrição da mesma e sua data de realização. 
-Todas as alterações realizadas na baseline devem ser registradas através da ferramenta de issues do Google Code, e, apenas, por membros da fábrica. Cada CR (issue) contém os seguintes campos1: 
-Nome 
-Descrição
-Template
-Deve ser escolhida a opção “Mudanca Baseline”.
-Summary
-Breve descrição do problema.
-Description
-Descrição detalhada do problema, respondendo as perguntas: 
-“Passos para reprodução”, “Qual saída esperada e qual é a saída real?”
-E qualquer outra informação que o solicitante achar importante.
-Status
-Detalhado na sessão a seguir: “Ciclo de vida da CR”.
-Owner
-Responsável pela resolução da CR.
-CC
-Co-responsável pela CR.
-Labels
-Esse campo refere-se ao tipo de CR e a sua prioridade.
-Os tipos de CR são:
-    Defeito - CR de defeito; 
-    Melhoria - CR de melhoria.
-E as prioridades, de acordo com as descrições apresentadas na sessão Atributos do documento IES-PLANO_GERENCIAMENTO_REQUISITOS, são:
-    Essencial;
-    Importante; 
-    Desejável.
-
-
-6.3 Ciclo de vida da CR
-Durante o ciclo de vida da solicitação, a CR recebe os seguintes status:
-
-Nome 
-Descrição
-Nova
-CR criada e ainda não atribuída.
-Atribuída
-CR com um responsável já designado.
-Iniciada
-CR após atribuída teve seu desenvolvimento iniciado.
-Resolvida
-Uma CR já definida como resolvida.
-Verificada
-Mudanças validadas pelo responsável pela abertura da CR.
-
-
-
-
-
-O fluxo entre as fases pode ser visto na figura a seguir:
-
-
-
-
-
-
-
-
-Figura 2: Fluxo do Status da Solicitação.
-
-7 AUDITORIA DA CONFIGURAÇÃO
-
-7.1 Auditoria Física
-As auditorias físicas visam verificar a adequação da nomenclatura e versionamento dos itens de configuração. Elas devem ocorrer antes de cada Avaliação Independente. Suas não conformidades devem ser corrigidas pelo gerente de configuração.
-
-
-7.2 Auditoria Funcional
-As auditorias funcionais serão realizadas antes da criação de baselines visando garantir que a mesma está sendo criada a partir de um produto estável. Para isso deve-se verificar se o sistema atende aos critérios de aceitação definidos em IES-PLANO_DE_TESTES.
+|   Estado inicial  |   Próximo estado   | Descrição |
+| ------------- | ------------- | ---------------- |
+|     |   new / bug   | Aplicar a novas issues 
+|     |  in progress  | Informa que está em execução |
+|     |  done | Informa que já foi implelemntado |
+|  done   | tested  | Informa que está sendo testado |
+| tested  | rejected | Informa que foi encontrado inconsistência |
+| tested  | Released | Informa que foi aprovado nos testes e está esperando a publicação |
+| Released  | published |  Informa que já foi publicado |
 
