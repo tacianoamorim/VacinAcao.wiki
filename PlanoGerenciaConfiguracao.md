@@ -30,8 +30,10 @@ Os artefatos que estão sobre controle da gerência de configuração, bem como 
 
 | Artefato    | Localização        |   Responsável   |
 | ------------- | ------------- | ------------ |
-| Código       | GitHub/VacinAcao/2-CodigoFonte          | Equipe |
-| Plano de Gerenciamento de Requisitos       | GitHub/Wiki          | Equipe |
+| [Código](https://github.com/tacianoamorim/VacinAcao)      | GitHub/VacinAcao/2-CodigoFonte          | Equipe |
+| [Documento de Requisitos](https://github.com/tacianoamorim/VacinAcao/wiki/Requisitos)       | GitHub/Wiki          | Equipe |
+| [Documento de Casos de Uso](https://github.com/tacianoamorim/VacinAcao/wiki/Casos-de-Uso)      | GitHub/Wiki          | Equipe |
+| [Plano de Gerenciamento de Requisitos](https://github.com/tacianoamorim/VacinAcao/wiki/PlanoGerenciaConfiguracao)      | GitHub/Wiki          | Equipe |
 
 ### 4.3 Política de para criação de branches
 Utilizaremos a seguinte estrutura de branches:
@@ -49,8 +51,7 @@ Utilizaremos a seguinte estrutura de branches:
 Esta sessão descreve os padrões de identificação dos artefatos adotados para o desenvolvimento do projeto. 
 
 ### 5.1 Identificadores
-Com exceção das atas de reunião e dos arquivos de código do sistema, a nomenclatura de todos os itens de configuração deve possuir o seguinte formato: T2D-<NOME_DO_ARTEFATO>, no qual “T2D” é a sigla referente ao nome da fábrica. Se o nome do artefato possuir mais de uma palavra, elas devem ser separadas por um undeline (_). Entre a sigla e nome do artefato, utiliza-se apenas um hífen, sem espaços. 
-Já nas atas de reunião, a nomenclatura deve ter a seguinte estrutura: 
+As atas de reunião deve ter a seguinte estrutura: 
 T2D-Ata-<DATA>, sendo que, assim como “T2D”, a palavra “Ata” deve ser usada obrigatoriamente. Como identificador de cada ata, utiliza-se a data de realização da reunião referente no formato AAAA-MM-DD. 
 
 ### 5.2 Controle de Versão
@@ -66,13 +67,80 @@ T2D-Ata-<DATA>, sendo que, assim como “T2D”, a palavra “Ata” deve ser us
 
 
 #######################################################
-## 5. Controle de configuração
 
-### 4.1 Criação de branch
+## 6 CONTROLE DA CONFIGURAÇÃO  Procedimento de mudança
 
-### 4.2 Nomenclaturas  
+### 6.1 Procedimento de mudança
+Vide Processo de Desenvolvimento da IESolutions.
 
-### 4.3 Solicitações de mudança
+6.2 Solicitação de mudança (CR)
 As solicitações de mudança em requisitos do projeto devem seguir os procedimentos apresentados no Plano de Gerenciamento de Requisitos (IES-PLANO_GERENCIAMENTO_REQUISITOS).
 O controle das mudanças realizadas nos artefatos deve ser realizado através da sessão “Histórico de Revisões”, apresentada em cada artefato. Esse histórico deve conter o nome do autor da mudança, a descrição da mesma e sua data de realização. 
 Todas as alterações realizadas na baseline devem ser registradas através da ferramenta de issues do Google Code, e, apenas, por membros da fábrica. Cada CR (issue) contém os seguintes campos1: 
+Nome 
+Descrição
+Template
+Deve ser escolhida a opção “Mudanca Baseline”.
+Summary
+Breve descrição do problema.
+Description
+Descrição detalhada do problema, respondendo as perguntas: 
+“Passos para reprodução”, “Qual saída esperada e qual é a saída real?”
+E qualquer outra informação que o solicitante achar importante.
+Status
+Detalhado na sessão a seguir: “Ciclo de vida da CR”.
+Owner
+Responsável pela resolução da CR.
+CC
+Co-responsável pela CR.
+Labels
+Esse campo refere-se ao tipo de CR e a sua prioridade.
+Os tipos de CR são:
+    Defeito - CR de defeito; 
+    Melhoria - CR de melhoria.
+E as prioridades, de acordo com as descrições apresentadas na sessão Atributos do documento IES-PLANO_GERENCIAMENTO_REQUISITOS, são:
+    Essencial;
+    Importante; 
+    Desejável.
+
+
+6.3 Ciclo de vida da CR
+Durante o ciclo de vida da solicitação, a CR recebe os seguintes status:
+
+Nome 
+Descrição
+Nova
+CR criada e ainda não atribuída.
+Atribuída
+CR com um responsável já designado.
+Iniciada
+CR após atribuída teve seu desenvolvimento iniciado.
+Resolvida
+Uma CR já definida como resolvida.
+Verificada
+Mudanças validadas pelo responsável pela abertura da CR.
+
+
+
+
+
+O fluxo entre as fases pode ser visto na figura a seguir:
+
+
+
+
+
+
+
+
+Figura 2: Fluxo do Status da Solicitação.
+
+7 AUDITORIA DA CONFIGURAÇÃO
+
+7.1 Auditoria Física
+As auditorias físicas visam verificar a adequação da nomenclatura e versionamento dos itens de configuração. Elas devem ocorrer antes de cada Avaliação Independente. Suas não conformidades devem ser corrigidas pelo gerente de configuração.
+
+
+7.2 Auditoria Funcional
+As auditorias funcionais serão realizadas antes da criação de baselines visando garantir que a mesma está sendo criada a partir de um produto estável. Para isso deve-se verificar se o sistema atende aos critérios de aceitação definidos em IES-PLANO_DE_TESTES.
+
