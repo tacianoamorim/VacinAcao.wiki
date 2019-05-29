@@ -23,24 +23,27 @@ Ferramentas necessárias para o desenvolvimento das atividades.
 ### 4.1 Armazenamento dos itens de configuração  
 O repositório para controle dos itens de configuração gerados no desenvolvimento do projeto segue a estrutura de diretórios a seguir:
 
+![](https://github.com/tacianoamorim/VacinAcao/blob/master/03-outros/Wiki-imagens/estruturaPastas.png?raw=true)
 
 ### 4.2 Artefatos dos itens de configuração
 Os artefatos que estão sobre controle da gerência de configuração, bem como sua localização no repositório estão relacionados na tabela a seguir:
+
 | Artefato    | Localização        |   Responsável   |
 | ------------- | ------------- | ------------ |
 | Código       | GitHub/VacinAcao/2-CodigoFonte          | Equipe |
 | Plano de Gerenciamento de Requisitos       | GitHub/Wiki          | Equipe |
 
-### 4.2 Política de para criação de branches
+### 4.3 Política de para criação de branches
 Utilizaremos a seguinte estrutura de branches:
 
-![](https://devel.roetzer-engineering.com/confluence/download/attachments/7078219/05.png)
+![](https://github.com/tacianoamorim/VacinAcao/blob/master/03-outros/Wiki-imagens/estruturaBranch.png?raw=true)
 
-
-| Artefato    | Localização        |   Responsável   |
-| ------------- | ------------- | ------------ |
-| Código       | GitHub/VacinAcao/2-CodigoFonte          | Equipe |
-| Plano de Gerenciamento de Requisitos       | GitHub/Wiki          | Equipe |
+| nome    | Utilização  |
+| ------------- | ------------- |
+| master      | Linha estável         |
+| developer      | Branch de integração do features        |
+| hotfix      | Branch para correção de bug's        |
+| release      | Branch criada para geração/teste de versões       |
 
 ## 5. Controle de configuração
 
