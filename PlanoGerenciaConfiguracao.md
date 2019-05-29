@@ -63,9 +63,9 @@ T2D-Ata-<DATA>, sendo que, assim como “T2D”, a palavra “Ata” deve ser us
 ## 6 CONTROLE DA CONFIGURAÇÃO
 
 ### 6.1 Solicitação de mudança (CR)
-Todas as alterações realizadas na baseline devem ser registradas através da ferramenta de issues do GitHub, e, apenas, por membros da fábrica. Cada CR (issue) contém os seguintes campos1: 
+Todas as alterações realizadas na baseline devem ser registradas através da ferramenta de issues do GitHub, e, apenas, por membros da fábrica. Cada CR (issue) contém os seguintes campos: 
 - Título 
-`descreva o número do caso de uso afetado e um resumo do erro, ex. _[UC001] XXXXXXXXX_. Caso afete mais de um ou nenhum descreva _[UC000] XXXXXXX_.`
+`descreva o número do caso de uso afetado e um resumo do erro, ex. [UC001] <resumo do erro>. Caso afete mais de um ou nenhum descreva [UC000] <resumo do erro>.`
 - Texto
 `RESUMO:`
 `Breve descrição do problema.`
