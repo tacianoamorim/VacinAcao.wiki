@@ -43,7 +43,7 @@ Deve ser possível realizar o cadastro dos lotes das vacinas pelo administrador 
 **[MMS]**
 
 ### [RF006] Registrar realocação de vacinas
-_**Prioridade:** [X]Essencial [ ]Importante [ ] Desejável_
+_**Prioridade:** [ ]Essencial [X]Importante [ ] Desejável_
 
 Deve ser possível registrar os lotes de vacinas adquiridas. 
 **[MMS]**
@@ -56,13 +56,13 @@ Deve ser possível registrar os surtos identificados no estado.
 
 
 ### [RF008] Registrar fases do desenvolvimento infantil
-_**Prioridade:** []Essencial [X]Importante [ ] Desejável_
+_**Prioridade:** [ ]Essencial [X]Importante [ ] Desejável_
 
 Deve ser possível Registrar informações inerentes ao desenvolvimento infantil. 
 **[MU]**
 
 ### [RF009] Registrar sugestões e reclamações
-_**Prioridade:** []Essencial [X]Importante [ ] Desejável_
+_**Prioridade:** [ ]Essencial [X]Importante [ ] Desejável_
 
 Deve ser possível registrar sugestões ou reclamações a respeitos do app ou a iteração com as unidades de atendimento. 
 **[MU]**
