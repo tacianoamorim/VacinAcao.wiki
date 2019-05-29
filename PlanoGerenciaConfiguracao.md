@@ -76,6 +76,7 @@ Todas as alterações realizadas na baseline devem ser registradas através da f
 - Deve ser atribuido a issue a algum mebro da equipe
 - Deve ser aplicado o rótulo new ou bug a issue
 
+![](https://github.com/tacianoamorim/VacinAcao/blob/master/03-outros/Wiki-imagens/templateIssue.png?raw=true)
 
 ### 6.2 Ciclo de vida da CR
 Durante o ciclo de vida da solicitação, a CR recebe os seguintes Rótulos:
