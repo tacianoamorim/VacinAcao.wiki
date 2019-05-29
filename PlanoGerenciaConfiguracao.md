@@ -18,15 +18,29 @@ Ferramentas necessárias para o desenvolvimento das atividades.
 | Editor de texto | Atual          | Ferramenta utilizada para edição de artefatos,podendo ser o Write(LibreOffice) ou Word(Microsoft). |
 | WhatsApp       | Atual          | Ferramenta utilizada para Comunicação. |
 
-## 4. Gerenciamento de configuração 
+## 4. Gerenciamento da configuração 
 
 ### 4.1 Armazenamento dos itens de configuração  
 O repositório para controle dos itens de configuração gerados no desenvolvimento do projeto segue a estrutura de diretórios a seguir:
 
 
 ### 4.2 Artefatos dos itens de configuração
+Os artefatos que estão sobre controle da gerência de configuração, bem como sua localização no repositório estão relacionados na tabela a seguir:
+| Artefato    | Localização        |   Responsável   |
+| ------------- | ------------- | ------------ |
+| Código       | GitHub/VacinAcao/2-CodigoFonte          | Equipe |
+| Plano de Gerenciamento de Requisitos       | GitHub/Wiki          | Equipe |
 
-### 4.3 Baselines do projeto 
+### 4.2 Política de para criação de branches
+Utilizaremos a seguinte estrutura de branches:
+
+![](https://devel.roetzer-engineering.com/confluence/download/attachments/7078219/05.png)
+
+
+| Artefato    | Localização        |   Responsável   |
+| ------------- | ------------- | ------------ |
+| Código       | GitHub/VacinAcao/2-CodigoFonte          | Equipe |
+| Plano de Gerenciamento de Requisitos       | GitHub/Wiki          | Equipe |
 
 ## 5. Controle de configuração
 
@@ -35,3 +49,6 @@ O repositório para controle dos itens de configuração gerados no desenvolvime
 ### 4.2 Nomenclaturas  
 
 ### 4.3 Solicitações de mudança
+As solicitações de mudança em requisitos do projeto devem seguir os procedimentos apresentados no Plano de Gerenciamento de Requisitos (IES-PLANO_GERENCIAMENTO_REQUISITOS).
+O controle das mudanças realizadas nos artefatos deve ser realizado através da sessão “Histórico de Revisões”, apresentada em cada artefato. Esse histórico deve conter o nome do autor da mudança, a descrição da mesma e sua data de realização. 
+Todas as alterações realizadas na baseline devem ser registradas através da ferramenta de issues do Google Code, e, apenas, por membros da fábrica. Cada CR (issue) contém os seguintes campos1: 
