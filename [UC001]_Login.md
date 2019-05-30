@@ -35,3 +35,8 @@
 **[FE01] Usuário inexistente 01**
 1. O sistema exibe uma mensagem de Usuário inexistente.
 2. O sistema volta para o passo 1 do fluxo principal.
+
+
+## Diagrama
+![](https://github.com/tacianoamorim/cadegotinha/wiki/Requisitos#rf001-login)
+
