@@ -46,7 +46,7 @@ _Ref.: https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workf
 | Branch    | Utilização  |
 | ------------- | ------------- |
 | master      | Linha estável         |
-| developer      | Branch de integração do features        |
+| develop      | Branch de integração do features        |
 | hotfix/      | Branch para correção de bug's        |
 | release/      | Branch criada para geração/teste de versão       |
 | feature/      | Branch criada para evolução do sistema       |
