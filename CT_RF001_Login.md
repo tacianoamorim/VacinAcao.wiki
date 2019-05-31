@@ -23,7 +23,9 @@
 |O usuário deve preencher os campos login e senha com dados válidos e clica no botão [Logar] |O sistema deverá exibir a tela de dashboard do sistema |
 
 
-### CT001: Realizar login utilizando senha ou usuário inválidos.
+***
+
+### CT002: Realizar login utilizando senha ou usuário inválidos.
 
 **Tipo de Teste:** Funcional  
 
