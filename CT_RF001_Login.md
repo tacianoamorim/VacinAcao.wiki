@@ -10,18 +10,17 @@
 
 **Severidade:** Alta.
 
-**Objetivo:** Deve ser possível ao cliente mover valores entre contas cadastradas no Sistema.
-Pré-Condições: 
-* O Engenheiro de Teste deve estar logado no sistema.
-* A conta destino já estar cadastrada.
+**Objetivo:** Deve ser possível ao usuário realizar o login no sistema.
+
+**Pré-Condições:** 
+* O usuário deve ter permissão para acessar o sistema.
 
 **Pós- Condições:**
-* O sistema deverá atualizar o saldo e disponibilizar um comprovante de transferência.
+* O sistema deverá exibir a tela de dashboard do sistema.
 
 |Procedimento  |Resultado Esperado |
 | :------------ | :----------- |
-|O usuário acessa a opção transferência no Menu       |O sistema exibe uma tela para selecionar, cadastrar uma conta destino ou visualizar operações futuras. |
-|O usuário seleciona a conta destino.|O sistema exibe uma tela com um formulário para preenchimento do valor e data. |
-|O usuário preenche e envia o formulário com o valor e data para realização da transferência. |O sistema exibe a tela com a confirmação de transferência incluída na fila. |
+|O usuário acessa preenche os campos login e senha com dados válidos e clica no botão [Logar] |O sistema deverá exibir a tela de dashboard do sistema |
+
 
 
