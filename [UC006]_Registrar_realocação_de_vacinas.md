@@ -1,33 +1,21 @@
 ## Pré-condições: 
 
-
+Estar logado como MMS ou MUS.
 
 
 ## Pós-condições: 
 
-<Liste aqui todas as pós-condições do caso de uso. Pós-condição de um caso de uso é a lista de possíveis estados em que o sistema pode estar imediatamente após o término da realização do caso de uso. >
-Requisitos atendidos: <Liste aqui todos os requisitos de cliente (RFs, RNFs e RESTs) do qual esse  caso de uso é derivado, referenciando apenas os códigos dos mesmos. Esse campo é obrigatório se a MRT não estiver sendo usada e pelo menos um RF precisa ser referenciado. > 
-<Opcional> Casos de Uso relacionados: <Liste aqui todos os casos de uso que possuem dependência com este, referenciando apenas os códigos dos mesmos. > 
+Registrar no Banco de Dados do Sistema a realocação de vacinas
 
 [[RF006]](https://github.com/tacianoamorim/VacinAcao/wiki/Requisitos#rf006-registrar-realoca%C3%A7%C3%A3o-de-vacinas)
 
 ## Fluxo de eventos principal
 
-<Descreva aqui o fluxo de eventos principal que ocorre durante a execução do caso de uso.Caso um passo do fluxo de eventos principal possa levar à execução de um fluxo alternativo ou de exceção, coloque o identificador do fluxo alterantivo/exceção ao lado deste passo. Lembre de deixar explícito como o caso de uso inicia.
-
-1. passo 1
-1. passo 2
-...
-
-## Fluxos Alternativos
-
-**[FA01] Fluxo Alternativo XX**
-
-<Use este espaço para descrever o fluxo alterantivo XXX do caso de uso.>
-...
+1. O usuário seleciona as unidades de saúde que contém as vacinas que serão realocadas e a que receberá, informa a quantidade que será realocada e registra. [FE01]
+2. O sistema exibe uma mensagem informando que registrado com sucesso.
 
 ##  Fluxos de Exceção
 
-[**FE01] Fluxo de Exceção WW**
-
-<Use este espaço para descrever o fluxo de exceção WW do caso de uso.>
+[**FE01] Fluxo de Exceção a unidade que cedeu ficou com estoque vazio**
+1. O sistema exibe uma mensagem dizendo que a unidade que cedeu não pode ficar com estoque vazio na realocação.
+2. O sistema volta para o passo 1 do fluxo principal.
