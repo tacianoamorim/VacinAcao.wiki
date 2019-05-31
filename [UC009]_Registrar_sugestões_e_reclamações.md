@@ -16,6 +16,6 @@ Registrar uma sugestão e/ou reclamação.
 
 ##  Fluxos de Exceção
 
-[**FE01] Fluxo de Exceção 01 Campos vazios**
+[**FE01] Fluxo de Exceção Campos vazios**
 
 1. O sistema destaca os campos vazios e exibe uma mensagem de que não pode haver campos  vazios.
