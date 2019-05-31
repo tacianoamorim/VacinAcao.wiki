@@ -15,43 +15,43 @@ _**MUS ->** Módulo Unidade de Saúde_
 ### [RF001] Login
 _**Prioridade:** [X]Essencial [ ]Importante [ ] Desejável_
 
-Deve ser possível realizar o login na aplicação pelos usuários ou demais perfis.
+Deve ser possível realizar o login na aplicação pelos usuários ou demais perfis. O login será realizado informando os seguintes dados: número SUS e senha.
 **[MMS],[MSS],[MUS],[MU]**
 
 ### [RF002] Cadastro das Campanhas de Vacinação
 _**Prioridade:** [ ]Essencial [X]Importante [ ] Desejável_
 
-Deve ser possível realizar o cadastro das campanhas de vacinação. Sendo registrados também as informações relativas aos valores utilizados para divulgação e logística. Assim como, o registro da quantidade de vacinas necessárias. 
+Deve ser possível realizar o cadastro das campanhas de vacinação. Sendo registrados também as informações relativas aos valores utilizados para divulgação e logística. Assim como, o registro da quantidade de vacinas necessárias. O cadastro será realizado informando os seguintes dados: nome da campanha, período de realização, período de divulgação, orçamento disponível para publicidade, quantidade de doses necessárias, percentual de aplicação prospectado e percentual de aplicação alcançado.
 **[MMS]**
 
 ### [RF003] Cadastro de lotes de vacinas
 _**Prioridade:** [X]Essencial [ ]Importante [ ] Desejável_
 
-Deve ser possível realizar o cadastro dos lotes das vacinas pelo administrador do sistema. 
+Deve ser possível realizar o cadastro dos lotes das vacinas pelo administrador do sistema. O cadastro será realizado informando os seguintes dados: descrição da vacina, nome do laboratório, número do lote, data de validade, quantidade de vacinas, valor do lote, informar se é dose única ou precisará de reforço, intervalo para reforço e data de aquisição.
 **[MMS]**
 
 ### [RF004] Registrar aplicação de vacinas
 _**Prioridade:** [X]Essencial [ ]Importante [ ] Desejável_
 
-Deve ser possível registrar as vacinas aplicadas no sistema. Onde a baixa no estoque deve ser realizada imediatamente após o registro.
+Deve ser possível registrar as vacinas aplicadas no sistema. Onde a baixa no estoque deve ser realizada imediatamente após o registro. O cadastro será realizado informando os seguintes dados: matrícula do vacinador, data da aplicação, vacina aplicada e número do lote.
 **[MUS]**
 
 ### [RF005] Registrar distribuição de vacinas
 _**Prioridade:** [X]Essencial [ ]Importante [ ] Desejável_
 
-Deve ser possível realizar o cadastro dos lotes das vacinas pelo administrador do sistema. 
-**[MMS]**
+Deve ser possível distribuir as vacinas cadastradas pelo administrador do sistema entre as unidades federativas ou unidades de atendimento (UPA's ou Postos de Saúde). 
+**[MMS][MUS]**
 
 ### [RF006] Registrar realocação de vacinas
 _**Prioridade:** [ ]Essencial [X]Importante [ ] Desejável_
 
-Deve ser possível registrar os lotes de vacinas adquiridas. 
-**[MMS]**
+Deve ser possível realocar as vacinas cadastradas entre as unidades federativas ou unidades de atendimento (UPA's ou Postos de Saúde). 
+**[MMS][MUS]**
 
 ### [RF007] Registrar surto
 _**Prioridade:** [ ]Essencial [X]Importante [ ] Desejável_
 
-Deve ser possível registrar os surtos identificados no estado. 
+Deve ser possível registrar os surtos identificados nas unidades federativas. 
 **[MSS]**
 
 
@@ -103,6 +103,13 @@ _**Prioridade:** [X]Essencial [ ]Importante [ ] Desejável_
 
 O sistema deve permitir que o usuário exporte e\ou compartilhe sua carteira de vacinação.
 **[MU]**
+
+### [RF016] Cadastro do vacinador
+_**Prioridade:** [ ]Essencial [ ]Importante [X] Desejável_
+
+O sistema deve permitir cadastro do vacinador. O cadastro será realizado informando os seguintes dados: nome, matrícula, CBO.
+**[MUS]**
+
 
 ***
 # Requisitos Não-Funcionais
