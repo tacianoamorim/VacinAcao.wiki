@@ -41,12 +41,16 @@ Utilizaremos a seguinte estrutura de branches:
 
 ![](https://github.com/tacianoamorim/VacinAcao/blob/master/03-outros/Wiki-imagens/estruturaBranch.png?raw=true)
 
-| nome    | Utilização  |
+_Ref.: https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow_
+
+| Branch    | Utilização  |
 | ------------- | ------------- |
 | master      | Linha estável         |
 | developer      | Branch de integração do features        |
-| hotfix      | Branch para correção de bug's        |
-| release      | Branch criada para geração/teste de versões       |
+| hotfix/      | Branch para correção de bug's        |
+| release/      | Branch criada para geração/teste de versão       |
+| feature/      | Branch criada para evolução do sistema       |
+
 
 ## 5 PADRÕES
 Esta sessão descreve os padrões de identificação dos artefatos adotados para o desenvolvimento do projeto. 
