@@ -1,4 +1,3 @@
-
 ## Diagrama de componentes
 ![](https://github.com/tacianoamorim/VacinAcao/blob/master/03-outros/Wiki-imagens/DiagramaComponente.png)
 
