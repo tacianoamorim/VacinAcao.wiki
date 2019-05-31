@@ -1,33 +1,23 @@
 ## Pré-condições: 
 
-O sistema deve ter vacinas previamente cadastradas no sistema.
+1. O usuário deve estar logado como MUS.
+2. O sistema deve ter vacinas previamente cadastradas no sistema.
 
 
 ## Pós-condições: 
 
-<Liste aqui todas as pós-condições do caso de uso. Pós-condição de um caso de uso é a lista de possíveis estados em que o sistema pode estar imediatamente após o término da realização do caso de uso. >
-Requisitos atendidos: <Liste aqui todos os requisitos de cliente (RFs, RNFs e RESTs) do qual esse  caso de uso é derivado, referenciando apenas os códigos dos mesmos. Esse campo é obrigatório se a MRT não estiver sendo usada e pelo menos um RF precisa ser referenciado. > 
-<Opcional> Casos de Uso relacionados: <Liste aqui todos os casos de uso que possuem dependência com este, referenciando apenas os códigos dos mesmos. > 
+O sistema exibe um relatório sobre estoque.
 
 [[RF003]](https://github.com/tacianoamorim/VacinAcao/wiki/Requisitos#rf003-relat%C3%B3rio-sobre-estoque)
 
 ## Fluxo de eventos principal
 
-<Descreva aqui o fluxo de eventos principal que ocorre durante a execução do caso de uso.Caso um passo do fluxo de eventos principal possa levar à execução de um fluxo alternativo ou de exceção, coloque o identificador do fluxo alterantivo/exceção ao lado deste passo. Lembre de deixar explícito como o caso de uso inicia.
-
-1. passo 1
-1. passo 2
-...
-
-## Fluxos Alternativos
-
-**[FA01] Fluxo Alternativo XX**
-
-<Use este espaço para descrever o fluxo alterantivo XXX do caso de uso.>
-...
+1. O usuário clica em gerar relatório de estoque.
+2. O sistema faz uma consulta ao banco de dados e exibe informações sobre as vacinas cadastradas e suas quantidades em estoque.[FE01]
 
 ##  Fluxos de Exceção
 
-[**FE01] Fluxo de Exceção WW**
+[**FE01] O sistema não conseguiu acessar ao banco de dados**
 
-<Use este espaço para descrever o fluxo de exceção WW do caso de uso.>
+1. O sistema exibe uma mensagem informando que não foi possível conectar ao banco de dados.
+2 O sistema volta ao passo 1 do fluxo principal.
