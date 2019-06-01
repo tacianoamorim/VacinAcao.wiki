@@ -1,30 +1,30 @@
 ## Pré-condições: 
 
-
+O usuário deve estar logado no sistema.
 
 
 ## Pós-condições: 
 
-<Liste aqui todas as pós-condições do caso de uso. Pós-condição de um caso de uso é a lista de possíveis estados em que o sistema pode estar imediatamente após o término da realização do caso de uso. >
-Requisitos atendidos: <Liste aqui todos os requisitos de cliente (RFs, RNFs e RESTs) do qual esse  caso de uso é derivado, referenciando apenas os códigos dos mesmos. Esse campo é obrigatório se a MRT não estiver sendo usada e pelo menos um RF precisa ser referenciado. > 
-<Opcional> Casos de Uso relacionados: <Liste aqui todos os casos de uso que possuem dependência com este, referenciando apenas os códigos dos mesmos. > 
+O usuário registra as fases do desenvolvimento da criança.
 
 [[RF008]](https://github.com/tacianoamorim/VacinAcao/wiki/Requisitos#rf008-registrar-fases-do-desenvolvimento-infantil)
 
 ## Fluxo de eventos principal
 
-<Descreva aqui o fluxo de eventos principal que ocorre durante a execução do caso de uso.Caso um passo do fluxo de eventos principal possa levar à execução de um fluxo alternativo ou de exceção, coloque o identificador do fluxo alterantivo/exceção ao lado deste passo. Lembre de deixar explícito como o caso de uso inicia.
-
-1. passo 1
-1. passo 2
+1. O usuário navega até a aba de registro de fases do desenvolvimento infantil.
+2. O usuário preenche os dados referentes a criança. (idade*, peso*, altura*, e outras informações que achar pertinente)
+3. O usuário aperta em "registrar" e o banco de dados salva todos os dados no sistema. [FA01] [FA02]
 ...
 
 ## Fluxos Alternativos
 
-**[FA01] Fluxo Alternativo XX**
+[FA01] Campo não preenchido  
 
-<Use este espaço para descrever o fluxo alterantivo XXX do caso de uso.>
-...
+O sistema envia ao usuário uma mensagem informando qual(is) campo(s) obrigatório(s) não foi/foram preenchido(s) e retorna ao passo 2.
+
+[FA02] Campo com caracteres inválidos  
+
+O sistema envia ao usuário uma mensagem informando qual(is) campo(s) obrigatório(s) foi/foram preenchido(s) de forma incorreta e retorna ao passo 2.
 
 ##  Fluxos de Exceção
 
