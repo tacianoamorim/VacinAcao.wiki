@@ -22,4 +22,3 @@ O usuário deve estar logado como administrador do sistema.
 
 1. O sistema informa que não há vacinas suficientes para serem enviadas a unidade e retorna ao passo 2.
 
-<Use este espaço para descrever o fluxo de exceção WW do caso de uso.>
