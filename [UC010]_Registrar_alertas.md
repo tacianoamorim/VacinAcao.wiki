@@ -1,33 +1,34 @@
 ## Pré-condições: 
 
-
+O usuário deve estar logado como administrador do sistema.
 
 
 ## Pós-condições: 
 
-<Liste aqui todas as pós-condições do caso de uso. Pós-condição de um caso de uso é a lista de possíveis estados em que o sistema pode estar imediatamente após o término da realização do caso de uso. >
-Requisitos atendidos: <Liste aqui todos os requisitos de cliente (RFs, RNFs e RESTs) do qual esse  caso de uso é derivado, referenciando apenas os códigos dos mesmos. Esse campo é obrigatório se a MRT não estiver sendo usada e pelo menos um RF precisa ser referenciado. > 
-<Opcional> Casos de Uso relacionados: <Liste aqui todos os casos de uso que possuem dependência com este, referenciando apenas os códigos dos mesmos. > 
+O alerta é registrado no sistema.
 
 [[RF010]](https://github.com/tacianoamorim/VacinAcao/wiki/Requisitos#rf010-registrar-alertas)
 
 ## Fluxo de eventos principal
 
-<Descreva aqui o fluxo de eventos principal que ocorre durante a execução do caso de uso.Caso um passo do fluxo de eventos principal possa levar à execução de um fluxo alternativo ou de exceção, coloque o identificador do fluxo alterantivo/exceção ao lado deste passo. Lembre de deixar explícito como o caso de uso inicia.
+1. O usuário navega até a aba de registro de alertas.
+2. O usuário preenche os dados referentes ao alerta (região*, idade miníma para a vacina*, tipo de vacina*, data que irá ocorrer*, duração*, complemento). 
+3. O usuário clica em "registrar" e o sistema salva as informações no banco de dados. [FA01] [FA02] [FE01]
 
-1. passo 1
-1. passo 2
-...
 
 ## Fluxos Alternativos
 
-**[FA01] Fluxo Alternativo XX**
+[FA01] Campo não preenchido
 
-<Use este espaço para descrever o fluxo alterantivo XXX do caso de uso.>
-...
+O sistema envia ao usuário uma mensagem informando qual(is) campo(s) obrigatório(s) não foi/foram preenchido(s) e retorna ao passo 2.
+
+[FA02] Campo com caracteres inválidos
+
+O sistema envia ao usuário uma mensagem informando qual(is) campo(s) obrigatório(s) foi/foram preenchido(s) de forma incorreta e retorna ao passo 2.
 
 ##  Fluxos de Exceção
 
-[**FE01] Fluxo de Exceção WW**
+[FE01] Alerta já cadastrado
 
-<Use este espaço para descrever o fluxo de exceção WW do caso de uso.>
+O sistema envia uma mensagem ao usuário informando que ja existe um alerta cadastrado contendo os mesmos dados e retorna ao passo 2.
+
