@@ -25,9 +25,3 @@ O sistema envia ao usuário uma mensagem informando qual(is) campo(s) obrigatór
 [FA02] Campo com caracteres inválidos  
 
 O sistema envia ao usuário uma mensagem informando qual(is) campo(s) obrigatório(s) foi/foram preenchido(s) de forma incorreta e retorna ao passo 2.
-
-##  Fluxos de Exceção
-
-[**FE01] Fluxo de Exceção WW**
-
-<Use este espaço para descrever o fluxo de exceção WW do caso de uso.>
