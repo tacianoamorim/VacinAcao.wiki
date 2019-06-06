@@ -11,7 +11,7 @@ A seguir são apresentados os casos de teste para o projeto, seguindo a ordem do
 * RF004 Registrar aplicação de vacinas
 * [RF005 Registrar distribuição de vacinas](CT_RF005_DistribuicaoVacinas)
 * RF006 Registrar realocação de vacinas
-* [RF007 Registrar surto](CT_RF007_RegistrarSurtos)
+* [RF007 Registrar surtos](CT_RF007_RegistrarSurtos)
 * [RF008 Registrar fases do desenvolvimento infantil](CT_RF008_FasesDesenvolvimentoInfantil)
 * RF009 Registrar sugestões e reclamações
 * [RF010 Registrar alertas](CT_RF010_Alertas)
