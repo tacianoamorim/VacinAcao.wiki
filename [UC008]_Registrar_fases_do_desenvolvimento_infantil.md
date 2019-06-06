@@ -12,8 +12,8 @@ O usuário registra as fases do desenvolvimento da criança.
 ## Fluxo de eventos principal
 
 1. O usuário navega até a aba de registro de fases do desenvolvimento infantil.
-2. O usuário preenche os dados referentes a criança. (idade*, peso*, altura*, e outras informações que achar pertinente)
-3. O usuário aperta em "registrar" e o banco de dados salva todos os dados no sistema. [FA01] [FA02]
+2. O usuário preenche os dados referentes a criança. (idade*, peso*, altura*, complemento).  [FA01] [FA02]
+3. O usuário aperta em "registrar" e o banco de dados salva todos os dados no sistema.
 
 ## Fluxos Alternativos
 
