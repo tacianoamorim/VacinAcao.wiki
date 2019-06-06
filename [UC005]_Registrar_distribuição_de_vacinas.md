@@ -1,7 +1,6 @@
 ## Pré-condições: 
 
 Deve existir lote de vacinas disponível para distribuição.
-Deve existir unidades de saúde cadastradas no sistema.
 O usuário deve estar logado como administrador do sistema.
 
 
@@ -11,7 +10,7 @@ O usuário deve estar logado como administrador do sistema.
 
 ## Fluxo de eventos principal
 
-1. O usuário seleciona qual unidade irá receber as vacinas.
+1. O preenche os dados relacionados a unidade que irá receber o lote de vacinas região*, endereço*, administração*, tipo da unidade*, complemento. [FA01] [FA02]
 2. O usuário seleciona qual lote de vacinas será enviado para a unidade e sua quantidade. [FE01]
 3. O usuário clica em "registrar" e o sistema salva as informações no banco de dados.
 
@@ -22,3 +21,12 @@ O usuário deve estar logado como administrador do sistema.
 
 1. O sistema informa que não há vacinas suficientes para serem enviadas a unidade e retorna ao passo 2.
 
+## Fluxos alternativos
+
+[FA01] Campo não preenchido
+
+O sistema envia ao usuário uma mensagem informando qual(is) campo(s) obrigatório(s) não foi/foram preenchido(s) e retorna ao passo 2.
+
+[FA02] Campo com caracteres inválidos
+
+O sistema envia ao usuário uma mensagem informando qual(is) campo(s) obrigatório(s) foi/foram preenchido(s) de forma incorreta e retorna ao passo 2.
