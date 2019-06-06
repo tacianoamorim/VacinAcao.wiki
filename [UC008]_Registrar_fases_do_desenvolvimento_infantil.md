@@ -14,14 +14,13 @@ O usuário registra as fases do desenvolvimento da criança.
 1. O usuário navega até a aba de registro de fases do desenvolvimento infantil.
 2. O usuário preenche os dados referentes a criança. (idade*, peso*, altura*, e outras informações que achar pertinente)
 3. O usuário aperta em "registrar" e o banco de dados salva todos os dados no sistema. [FA01] [FA02]
-...
 
 ## Fluxos Alternativos
 
 [FA01] Campo não preenchido  
 
-O sistema envia ao usuário uma mensagem informando qual(is) campo(s) obrigatório(s) não foi/foram preenchido(s) e retorna ao passo 2.
+1. O sistema envia ao usuário uma mensagem informando qual(is) campo(s) obrigatório(s) não foi/foram preenchido(s) e retorna ao passo 2.
 
 [FA02] Campo com caracteres inválidos  
 
-O sistema envia ao usuário uma mensagem informando qual(is) campo(s) obrigatório(s) foi/foram preenchido(s) de forma incorreta e retorna ao passo 2.
+1. O sistema envia ao usuário uma mensagem informando qual(is) campo(s) obrigatório(s) foi/foram preenchido(s) de forma incorreta e retorna ao passo 2.
