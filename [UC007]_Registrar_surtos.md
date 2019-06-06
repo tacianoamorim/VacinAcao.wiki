@@ -12,7 +12,7 @@ O registro do surto de doença é registrado no sistema.
 ## Fluxo de eventos principal
 
 1. O usuário navega até a aba de registro de surtos.
-2. O usuário preenche os dados referentes ao surto da doença. (região*, quantidade aproximada de casos*, tipo de doença*, data*, observações) e aperta em "registrar". [FA001] [FA002]
+2. O usuário preenche os dados referentes ao surto da doença. (região*, quantidade aproximada de casos*, tipo de doença*, data*, tipo de surto*, observações) e aperta em "registrar". [FA001] [FA002]
 3. O sistema salva os dados no banco de dados.
 ...
 
