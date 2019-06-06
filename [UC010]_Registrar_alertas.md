@@ -12,7 +12,7 @@ O alerta é registrado no sistema.
 ## Fluxo de eventos principal
 
 1. O usuário navega até a aba de registro de alertas.
-2. O usuário preenche os dados referentes ao alerta (região*, idade miníma para a vacina*, tipo de vacina*, data que irá ocorrer*, duração*, complemento). 
+2. O usuário preenche os dados referentes ao alerta (título*, texto*, complemento). 
 3. O usuário clica em "registrar" e o sistema salva as informações no banco de dados. [FA01] [FA02] [FE01]
 
 
