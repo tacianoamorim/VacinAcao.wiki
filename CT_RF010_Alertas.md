@@ -38,5 +38,5 @@
 
 |Procedimento  |Resultado Esperado |
 | :------------ | :----------- |
-|O usuário deve preencher os campos iguais ao de um alerta previamente cadastrado e apertar em "registrar" | O sistema deverá exibir a mensagem "Campo(s) obrigatório(s) não preenchido(s)" |
+|O usuário deve preencher os campos iguais ao de um alerta previamente cadastrado e apertar em "registrar" | O sistema deverá exibir a mensagem "Alerta já registrado" |
 
