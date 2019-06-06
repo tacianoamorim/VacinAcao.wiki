@@ -10,8 +10,8 @@ O usuário deve estar logado como administrador do sistema.
 
 ## Fluxo de eventos principal
 
-1. O preenche os dados relacionados a unidade que irá receber o lote de vacinas região*, endereço*, administração*, tipo da unidade*, complemento. [FA01] [FA02]
-2. O usuário seleciona qual lote de vacinas será enviado para a unidade e sua quantidade. [FE01]
+1. O preenche os dados relacionados a unidade que irá receber o lote de vacinas: região*, endereço*, administração*, tipo da unidade*, complemento. [FA01] [FA02]
+2. O usuário seleciona qual lote de vacinas será enviado para a unidade e sua quantidade*. [FE01] [FA01] [FA02]
 3. O usuário clica em "registrar" e o sistema salva as informações no banco de dados.
 
 
