@@ -8,7 +8,7 @@ A seguir são apresentados os casos de teste para o projeto, seguindo a ordem do
 * [RF001 Login](CT_RF001_Login)
 * [RF002 Cadastro das Campanhas de Vacinação](CT_RF002_CadastroCampanhasVacinação)
 * [RF003 Cadastro de lotes de vacinas](CT_RF003_CadastroLotesVacinas)
-* RF004 Registrar aplicação de vacinas
+* [RF004 Registrar aplicação de vacinas](CT_RF004_RegistrarAplicacaoVacinas)
 * [RF005 Registrar distribuição de vacinas](CT_RF005_DistribuicaoVacinas)
 * RF006 Registrar realocação de vacinas
 * [RF007 Registrar surtos](CT_RF007_RegistrarSurtos)
