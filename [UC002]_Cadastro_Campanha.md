@@ -14,21 +14,24 @@
 
 ## Fluxo de eventos principal
 
-1. O usuário deve preencher as informações ( Nome da campanha*, Público alvo*, Valor disponibilizado para propaganda (TV, Rádio, Web), Valor disponibilizado para os custos logísticos, Quantidade de vacinas disponibilizadas*, Período da campanha* e perído da vacinação* ). **[FE01]**
-2. O usuário clica no botão Salvar ou tecla ENTER
+1. O usuário deve preencher as informações (nome*, valor*, código*, data de início da divulgação*, data final da divulgação*, data início execução*, data fim execução*, observação). 
+2. O usuário clica no botão Salvar. [FA01] [FA02] [FE01]
+3. O sistema salva os dados e atualiza o banco de dados.
+
 
 
 ## Fluxos Alternativos
 
-**[FA01] Fluxo Alternativo XX**
+**[FA01] Campo não preenchido**
 
-<Use este espaço para descrever o fluxo alterantivo XXX do caso de uso.>
-...
+1. O sistema envia ao usuário uma mensagem informando qual(is) campo(s) obrigatório(s) não foi/foram preenchido(s) e retorna ao passo 1.
 
-##  Fluxos de Exceção
+**[FA02] Campo com caracteres inválidos**
 
-**[FE01] Campos obrigatórios não preenchidos**
+1. O sistema envia ao usuário uma mensagem informando qual(is) campo(s) obrigatório(s) foi/foram preenchido(s) de forma incorreta e retorna ao passo 1.
 
-1. Caso algum dos campos obrigatórios não esteja preenchido o sistema deve exibir a mensagem _"Preencha todos os campos obrigatórios"_;
-2. O sistema deve destacar todos os campos obrigatórios não preenchidos;
-3. O sistema volta para o passo 1 do fluxo principal.
+## Fluxos Excepcionais 
+
+**[FE01] Campanha já cadastrada**
+
+1. O sistema envia ao usuário uma mensagem informando que a campanha já foi cadastrada e retorna ao passo 1.
