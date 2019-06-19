@@ -20,4 +20,5 @@ A seguir são apresentados os casos de teste para o projeto, seguindo a ordem do
 * [RF013 Consultar campanhas disponíveis](CT_RF013_ConsultarCampanhasDisponíveis)
 * RF014 Relatório sobre estoque
 * [RF015 Exportar/compartilhar carteira de vacinação](CT_RF015_ExportarCompartilharCarteiraVacinação)
-* [RF016 Cadastro do vacinador](CT_RF016_CadastroVacinador)
+* [RF016 Cadastro de vacina](CT_RF016_CadastroVacina)
+* [RF017 Cadastro do vacinador](CT_RF017_CadastroVacinador)
