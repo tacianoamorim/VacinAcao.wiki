@@ -18,7 +18,7 @@
 |Procedimento  |Resultado Esperado |
 | :------------ | :----------- |
 |O tester deve navegar até a aba de cadastro de campanhas| O sistema exibe a tela de cadastro |
-|O tester deve preencher os campos: nome*, valor*, código*, data de início da divulgação*, data final da divulgação*, data início execução*, data fim execução*, observação | sistema deverá exibir uma mensagem informando que a vacina foi salva com sucesso|
+|O tester deve preencher os campos: nome*, valor*, código*, data de início da divulgação*, data final da divulgação*, data início execução*, data fim execução*, observação e aperta em "Registrar"|O sistema deverá exibir uma mensagem informando que a vacina foi salva com sucesso|
 |O sistema salva os dados e atualiza o banco de dados|
 
 
