@@ -104,7 +104,13 @@ _**Prioridade:** [X]Essencial [ ]Importante [ ] Desejável_
 O sistema deve permitir que o usuário exporte e\ou compartilhe sua carteira de vacinação.
 **[MU]**
 
-### [RF016] Cadastro do vacinador
+### [RF016] Cadastro de vacina
+_**Prioridade:** [x]Essencial [ ]Importante [ ] Desejável_
+
+O sistema deve permitir cadastro de vacinas. O cadastro será realizado informando os seguintes dados: nome, código, prescrição.
+**[MMS],[MSS]**
+
+### [RF017] Cadastro do vacinador
 _**Prioridade:** [ ]Essencial [ ]Importante [X] Desejável_
 
 O sistema deve permitir cadastro do vacinador. O cadastro será realizado informando os seguintes dados: nome, matrícula, CBO.
