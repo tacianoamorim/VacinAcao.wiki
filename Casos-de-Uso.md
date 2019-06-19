@@ -27,7 +27,7 @@
 
 [[UC013] Consultar campanhas disponíveis]([UC013]_Consultar_campanhas_disponíveis)
 
-[[UC014] Relatórios sobre estoque]([UC014]_Relatórios_sobre_estoque)
+[[UC014] Relatórios de estoque]([UC014]_Relatórios_sobre_estoque)
 
 [[UC015] Exportar/compartilhar carteira de vacinação]([UC015]_Exportar_compartilhar_carteira_de_vacinação)
 
