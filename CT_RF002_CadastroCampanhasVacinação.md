@@ -5,7 +5,7 @@
 
 |**Tipo de Teste: Funcional**  | **Tipo de Execução: Manual** |
 |:--------- | --------- |
-|**Cenário: Ambiente do usuário** |**Severidade: Alta** |
+|**Cenário: Ambiente do usuário** |**Severidade: Média** |
 
 **Objetivo:** Deve ser possível ao usuário realizar o cadastro de campanhas.
 
@@ -28,7 +28,7 @@
 
 |**Tipo de Teste: Funcional**  | **Tipo de Execução: Manual** |
 |:--------- | --------- |
-|**Cenário: Ambiente do usuário** |**Severidade: Alta** |
+|**Cenário: Ambiente do usuário** |**Severidade: Média** |
 
 **Objetivo:** O sistema não deve permitir que o cadastro de campanha seja realizado com campos obrigatórios vazios.
 
