@@ -30,3 +30,5 @@
 [[UC014] Relatórios sobre estoque]([UC014]_Relatórios_sobre_estoque)
 
 [[UC015] Exportar/compartilhar carteira de vacinação]([UC015]_Exportar_compartilhar_carteira_de_vacinação)
+
+[[UC016] Cadastrar vacina]([UC016]_Cadastrar_Vacina)
