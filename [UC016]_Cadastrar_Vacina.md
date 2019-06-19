@@ -32,4 +32,4 @@
 
 **[FE01] Vacina já cadastrada**
 
-1. O sistema envia ao usuário uma mensagem informando que a vacina já foi aplicada e retorna ao passo 2.
+1. O sistema envia ao usuário uma mensagem informando que a vacina já foi cadastrada e retorna ao passo 2.
