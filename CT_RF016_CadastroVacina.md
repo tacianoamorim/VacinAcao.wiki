@@ -18,8 +18,8 @@
 |Procedimento  |Resultado Esperado |
 | :------------ | :----------- |
 |O tester deve navegar até a aba de cadastro de vacinas| O sistema exibe a tela de cadastro |
-|O tester deve preencher os campos: nome*, código*, prescrição*, lote*| |
-|O tester deve apertar em "registrar"| O sistema deverá exibir uma mensagem informando que a vacina foi salva com sucesso|
+|O tester deve preencher os campos: nome*, código*, prescrição*, lote* e apertar em "Registrar"| O sistema deverá exibir uma mensagem informando que a vacina foi salva com sucesso |
+|O sistema salva os dados e atualiza o banco de dados|
 
 
 ***
