@@ -15,7 +15,7 @@
 
 1. O usuário navega até a aba de cadastro de vacinas.
 2. O usuário preenche os dados referentes a vacina. (nome*, código*, prescrição*, lote*).
-3. O usuário clica em "Registrar". [FA01] [FA02]
+3. O usuário clica em "Registrar". [FA01] [FA02] [FE01]
 4. O sistema salva as informações e atualiza o banco de dados.
 
 ## Fluxos Alternativos
