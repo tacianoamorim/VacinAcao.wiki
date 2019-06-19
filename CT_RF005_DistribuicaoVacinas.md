@@ -10,7 +10,7 @@
 **Objetivo:** Deve ser possível ao usuário realizar distribuição de lote de vacinas.
 
 **Pré-Condições:** 
-* O usuário deve estar logado no sistema.
+* O tester deve estar logado no sistema.
 * Deve haver lotes de vacina previamente cadastrados no sistema.
 
 **Pós-Condições:**
@@ -18,7 +18,8 @@
 
 |Procedimento  |Resultado Esperado |
 | :------------ | :----------- |
-|O usuário deve preencher os campos  |O sistema deverá exibir uma mensagem informando que a distribuição foi salva com sucesso|
+|O tester deve preencher os campos: região*, endereço*, administração*, tipo da unidade* e complemento| |
+|O tester deve apertar em "registrar"| O sistema deverá exibir uma mensagem informando que a distribuição foi salva com sucesso|
 
 
 ***
