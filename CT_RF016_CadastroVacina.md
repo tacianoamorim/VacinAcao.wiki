@@ -41,11 +41,7 @@
 |Procedimento  |Resultado Esperado |
 | :------------ | :----------- |
 |O tester deve navegar até a aba de cadastro de vacinas| O sistema exibe a tela de cadastro de vacinas|
-|O tester deve preencher os campos:  nome*, código*, prescrição* e manter o campo lote* vazio| |
-|O tester deve apertar em "registrar"| O sistema deverá exibir uma mensagem informando que não foi possível realizar o cadastro da vacina e informar que existem campos vazios.|
-|O tester deve preencher os campos:  lote*, código*, prescrição* e manter o campo nome* vazio| |
-|O tester deve apertar em "registrar"| O sistema deverá exibir uma mensagem informando que não foi possível realizar o cadastro da vacina e informar que existem campos vazios.|
-|O tester deve preencher os campos:  nome*, lote*, prescrição* e manter o campo código* vazio| |
-|O tester deve apertar em "registrar"| O sistema deverá exibir uma mensagem informando que não foi possível realizar o cadastro da vacina e informar que existem campos vazios.|
-|O tester deve preencher os campos:  nome*, código*, lote* e manter o campo prescrição* vazio| |
-|O tester deve apertar em "registrar"| O sistema deverá exibir uma mensagem informando que não foi possível realizar o cadastro da vacina e informar que existem campos vazios.|
+|O tester deve preencher os campos:  nome*, código*, prescrição* e manter o campo lote* vazio e aperta em "Registrar| O sistema deverá exibir uma mensagem informando que não foi possível realizar o cadastro da vacina e informar que existem campos vazios.|
+|O tester deve preencher os campos:  lote*, código*, prescrição* e manter o campo nome* vazio e aperta em "registrar"| O sistema deverá exibir uma mensagem informando que não foi possível realizar o cadastro da vacina e informar que existem campos vazios.|
+|O tester deve preencher os campos:  nome*, lote*, prescrição* e manter o campo código* vazio e aperta em "registrar"| O sistema deverá exibir uma mensagem informando que não foi possível realizar o cadastro da vacina e informar que existem campos vazios.|
+|O tester deve preencher os campos:  nome*, código*, lote* e manter o campo prescrição* vazio e aperta em "registrar"| O tester deve apertar em "registrar"| O sistema deverá exibir uma mensagem informando que não foi possível realizar o cadastro da vacina e informar que existem campos vazios.|
