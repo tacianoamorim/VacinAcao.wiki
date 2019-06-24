@@ -25,5 +25,8 @@
 1. O sistema exibe uma mensagem de Usuário inexistente.
 2. O sistema volta para o passo 1 do fluxo principal.
 
+## Diagrama de classe
+![](https://github.com/tacianoamorim/VacinAcao/blob/master/03-outros/Wiki-imagens/[UC001]DiagramaClasse.png?raw=true)
+
 ## Diagrama de sequência
 ![](https://github.com/tacianoamorim/VacinAcao/blob/master/03-outros/Wiki-imagens/[UC001]DiagramaSequencia.png?raw=true)
