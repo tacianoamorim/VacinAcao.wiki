@@ -61,7 +61,7 @@ T2D-Ata-<DATA>, sendo que, assim como “T2D”, a palavra “Ata” deve ser us
 
 ### 5.2 Controle de Versão
 - As versões dos artefatos sob a gerência de configuração devem ser representadas no padrão “X.Y”, no qual o “X” é um número decimal, que representa uma versão final do artefato, ou seja, cada incremento neste número indica uma aprovação do artefato. Já o “Y” é um número decimal, que representa uma alteração na versão final do artefato, ou seja, cada incremento do mesmo indica uma alteração no artefato.
-- As versões dos artefatos relativos as versões do sistema devem ser representadas no padrão “X.Y.Z”, no qual o “X” é um número decimal, que representa uma versão arqutetural, ou seja, cada incremento neste número indica houve uma mudança relevante na arquitetura do projeto. Já o “Y” é um número decimal, que representa uma ou mais novas funcionalidades liberadas e o "Z" é um número decimal, que representa uma ou mais correções de erro liberadas.
+- As versões dos artefatos relativos as versões do sistema devem ser representadas no padrão “X.Y.Z”, no qual o “X” é um número decimal, que representa uma versão arquitetural, ou seja, cada incremento neste número indica houve uma mudança relevante na arquitetura do projeto. Já o “Y” é um número decimal, que representa uma ou mais novas funcionalidades liberadas e o "Z" é um número decimal, que representa uma ou mais correções de erro liberadas.
 
 
 ## 6 CONTROLE DA CONFIGURAÇÃO
@@ -77,12 +77,17 @@ Todas as alterações realizadas na baseline devem ser registradas através da f
 `Descrição detalhada do problema, respondendo as perguntas: `
 `“Passos para reprodução”, “Qual saída esperada e qual é a saída real?”`
 `E qualquer outra informação que o solicitante achar importante.`
-- Deve ser atribuido a issue a algum mebro da equipe
+- Deve ser atribuído a issue a algum membro da equipe
 - Deve ser aplicado o rótulo new ou bug a issue
 
 ![](https://github.com/tacianoamorim/VacinAcao/blob/master/03-outros/Wiki-imagens/templateIssue.png?raw=true)
 
-### 6.2 Ciclo de vida da CR
+### 6.2 Quadro de atividades
+
+Todas as atividades serão visualizadas no quadro online 
+![Quadro de atividades do projeto](https://github.com/tacianoamorim/VacinAcao/projects/1)
+
+### 6.3 Ciclo de vida da CR
 Durante o ciclo de vida da solicitação, a CR recebe os seguintes Rótulos:
 
 |   Estado inicial  |   Próximo estado   | Descrição |
