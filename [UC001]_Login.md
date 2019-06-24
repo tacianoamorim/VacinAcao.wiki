@@ -16,14 +16,12 @@
 ## Fluxos Alternativos
 
 **[FA01] Login ou Senha incorretos 01**
+1. O sistema exibe uma mensagem de "Login ou senha incorreta".
+2. O sistema volta para o passo 2 do fluxo principal.
 
-1. O sistema exibe uma mensagem de Login ou senha incorretos.
-2. O sistema destaca o campo de Login
-3. O sistema volta para o passo 1 do fluxo principal.
-
-**[FA02] Usuário inexistente 01**
-1. O sistema exibe uma mensagem de Usuário inexistente.
-2. O sistema volta para o passo 1 do fluxo principal.
+**[FA02] Usuário inexistente**
+1. O sistema exibe uma mensagem de usuário ou servidor inexistente.
+2. O sistema volta para o passo 2 do fluxo principal.
 
 ## Diagrama de classe
 ![](https://github.com/tacianoamorim/VacinAcao/blob/master/03-outros/Wiki-imagens/[UC001]DiagramaClasse.png?raw=true)
