@@ -33,3 +33,9 @@
 **[FE01] Vacina já cadastrada**
 
 1. O sistema envia ao usuário uma mensagem informando que a vacina já foi cadastrada e retorna ao passo 2.
+https://github.com/tacianoamorim/VacinAcao/raw/master/03-outros/Wiki-imagens/UML%20VACINA.png
+## Diagrama de classe
+![](https://github.com/tacianoamorim/VacinAcao/blob/master/03-outros/Wiki-imagens/Diagrama de classe UML - VACINA.png?raw=true)
+
+## Diagrama de sequência
+![](https://github.com/tacianoamorim/VacinAcao/blob/master/03-outros/Wiki-imagens/UML%20VACINA.png?raw=true)
