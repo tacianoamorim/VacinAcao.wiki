@@ -1,5 +1,4 @@
 ## Pré-condições: 
-
 - O usuário deve ter cadastro no sistema
 
 ## Pós-condições: 
@@ -10,9 +9,9 @@
 [[RNF02]](https://github.com/tacianoamorim/VacinAcao/wiki/Requisitos#rnf02-seguran%C3%A7a)
 
 ## Fluxo de eventos principal
-
-1. O usuário informa o seu login e senha e faz o login. [FA01][FA02]
-2. O sistema informa que o login foi realizado com sucesso.
+1. O usuário informa se o login é de usuário ou servidor.
+2. O usuário informa o seu login (matrícula ou número SUS) e senha. [FA01][FA02]
+3. O usuário tecla ENTER ou clica no botão OK. 
 
 ## Fluxos Alternativos
 
@@ -28,4 +27,3 @@
 
 ## Diagrama de sequência
 ![](https://github.com/tacianoamorim/VacinAcao/blob/master/03-outros/Wiki-imagens/[UC001]DiagramaSequencia.png?raw=true)
-
