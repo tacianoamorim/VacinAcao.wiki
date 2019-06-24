@@ -13,7 +13,7 @@
 
 ### Projeto
 * [Plano de Gerência de Configuração e Manutenção](PlanoGerenciaConfiguracao)  
-* [Pojeto de Teste](ProjetoDeTeste)
+* [Projeto de Teste](ProjetoDeTeste)
 * [Diagramas](Diagramas)  
 * [Modelo de entidade e relacionamento](MER)  
 
