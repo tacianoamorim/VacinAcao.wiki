@@ -84,8 +84,7 @@ Todas as alterações realizadas na baseline devem ser registradas através da f
 
 ### 6.2 Quadro de atividades
 
-Todas as atividades serão visualizadas no quadro online 
-![Quadro de atividades do projeto](https://github.com/tacianoamorim/VacinAcao/projects/1)
+Todas as atividades serão visualizadas no quadro online [Quadro de atividades do projeto](https://github.com/tacianoamorim/VacinAcao/projects/1)
 
 ### 6.3 Ciclo de vida da CR
 Durante o ciclo de vida da solicitação, a CR recebe os seguintes Rótulos:
